@@ -1,0 +1,6 @@
+{
+  "name": "سُعرة — حاسبة السعرات والتوصيات الذكية",
+  "description": "تطبيق ذكي لحساب السعرات الحرارية والماكروز مع نظام إعلانات ومكملات متوافق مع أهدافك ومؤشرات عوائد مالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
